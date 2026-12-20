@@ -135,45 +135,31 @@ Physics-based exponential curve-fitting model for moisture absorption and satura
 
 ---
 
-## How I Build
+## 🧭 How I Build
 
 <div align="center">
 
-### ENGINEERING AN AI SOLUTION
+```mermaid
+flowchart TD
+    A[Problem Definition] --> B[Data Collection]
+    B --> C[Preprocessing & Augmentation]
+    C --> D{Solution Path}
+    D --> E[Computer Vision Model]
+    D --> F[RAG & LLM Agents]
+    D --> G[Classical ML & Physics-based Models]
+    E --> H[Evaluation & Explainability]
+    F --> H
+    G --> H
+    H --> I[Deployment: FastAPI / Flask / Streamlit / Gradio]
+
+    style A fill:#0F172A,stroke:#2DD4BF,color:#FFFFFF
+    style D fill:#0F172A,stroke:#FACC15,color:#FFFFFF
+    style I fill:#0F172A,stroke:#22C55E,color:#FFFFFF
+```
 
 </div>
 
-```mermaid
-flowchart TD
-    A(["01 · PROBLEM DEFINITION"]) --> B["02 · DATA COLLECTION"]
-
-    B --> C["03 · DATA PREPROCESSING<br/>Cleaning · Augmentation · OCR"]
-
-    C --> D{"04 · SELECT AI APPROACH"}
-
-    D --> E["Computer Vision<br/>CNN · ViT · YOLO"]
-    D --> F["Generative AI<br/>LLMs · RAG · Agents"]
-    D --> G["Classical ML<br/>RF · SVM · Curve Fitting"]
-
-    E --> H["05 · MODEL DEVELOPMENT"]
-    F --> H
-    G --> H
-
-    H --> I["06 · EVALUATION & EXPLAINABILITY<br/>Metrics · Cross-validation · Grad-CAM"]
-
-    I --> J{"Performance satisfactory?"}
-
-    J -->|No| H
-    J -->|Yes| K["07 · DEPLOYMENT<br/>FastAPI · Flask · Gradio · Streamlit"]
-
-    K --> L(["08 · USER-READY AI SOLUTION"])
-
-    style A fill:#172554,stroke:#38BDF8,color:#fff
-    style L fill:#064E3B,stroke:#22C55E,color:#fff
-    style D fill:#4C1D95,stroke:#A78BFA,color:#fff
-    style J fill:#713F12,stroke:#FACC15,color:#fff
-    style K fill:#881337,stroke:#FB7185,color:#fff
-```
+---
 
 
 ## Tech stack
