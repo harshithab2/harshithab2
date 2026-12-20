@@ -16,7 +16,7 @@ Final-year B.Tech CSE (Hons.) in AI & ML with a FinTech minor, R.V. University, 
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
 Final-year B.Tech student in Computer Science Engineering, specializing in Artificial Intelligence & Machine Learning with a minor in FinTech at R.V. University, graduating in 2027.
 
@@ -28,7 +28,7 @@ I prioritize transparency in everything I build, treating explainability as a fo
 
 <div align="center">
 
-## ⚙️ AI Pipeline Console
+## AI Pipeline Console
 
 <table>
 <tr>
@@ -64,7 +64,7 @@ FastAPI, Flask, Streamlit, Gradio, Arduino
 
 ---
 
-## 💼 Experience
+## Experience
 
 | Role | Where | When |
 |:--|:--|:--|
@@ -74,13 +74,13 @@ FastAPI, Flask, Streamlit, Gradio, Arduino
 
 ---
 
-## 🚀 Featured projects
+## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌾 [Kisan-Mind](https://github.com/harshithab2/Kisan_AI.git)
+### [Kisan-Mind](https://github.com/harshithab2/Kisan_AI.git)
 Multi-agent agronomist assistant with ViT-B/16 crop-disease classification, bilingual (English/Kannada) advisory, weather-aware spray scheduling, pesticide cost estimation, dealer lookup and voice output.
 
 `Python` `Vision Transformer` `FastAPI` `Agentic AI`
@@ -88,7 +88,7 @@ Multi-agent agronomist assistant with ViT-B/16 crop-disease classification, bili
 </td>
 <td width="50%" valign="top">
 
-### 📚 [EdgeLearn](https://github.com/harshithab2/EdgeLearn-Offline-AI-Tutoring-System.git)
+### [EdgeLearn](https://github.com/harshithab2/EdgeLearn-Offline-AI-Tutoring-System.git)
 Offline AI tutor with PDF ingestion, Tesseract OCR, sentence embeddings and FAISS-based RAG for textbook Q&A, quiz generation, concept mapping and progress tracking.
 
 `TinyLlama` `Mistral` `FAISS` `Streamlit`
@@ -98,7 +98,7 @@ Offline AI tutor with PDF ingestion, Tesseract OCR, sentence embeddings and FAIS
 <tr>
 <td width="50%" valign="top">
 
-### 🎥 [Meeting Intelligence](https://github.com/harshithab2/meeting-intelligence.git)
+### [Meeting Intelligence](https://github.com/harshithab2/meeting-intelligence.git)
 Evidence-aware multimodal Google Meet bot with speaker-attributed transcription, head-pose analysis and LLM extraction of decisions and action items, with source-citation matching and commitment auditing.
 
 `Deepgram` `MediaPipe` `Flask` `LLMs`
@@ -106,7 +106,7 @@ Evidence-aware multimodal Google Meet bot with speaker-attributed transcription,
 </td>
 <td width="50%" valign="top">
 
-### 🚗 [Vehicle Detection & Beam Control](https://github.com/harshithab2/Enhanced-VGG-16-for-Accurate-Vehicle-Detection.git)
+### [Vehicle Detection & Beam Control](https://github.com/harshithab2/Enhanced-VGG-16-for-Accurate-Vehicle-Detection.git)
 Custom CNN, VGG-16 and Enhanced VGG-16 classifiers with Grad-CAM explainability, plus a YOLOv8n adaptive headlight system driving Arduino UNO servo motors over serial.
 
 `CNN` `VGG-16` `Grad-CAM` `YOLOv8` `Arduino`
@@ -116,7 +116,7 @@ Custom CNN, VGG-16 and Enhanced VGG-16 classifiers with Grad-CAM explainability,
 <tr>
 <td width="50%" valign="top">
 
-### ⛓️ [ChainShield](https://github.com/harshithab2/ChainShield.git)
+### [ChainShield](https://github.com/harshithab2/ChainShield.git)
 Distributed network defense framework: Scapy and Random Forest IDS on NSL-KDD, with SHA-256 logging, Ethereum smart contracts, IP reputation, firewall blocking and Flask monitoring.
 
 `Scapy` `Random Forest` `Ethereum` `Flask`
@@ -124,7 +124,7 @@ Distributed network defense framework: Scapy and Random Forest IDS on NSL-KDD, w
 </td>
 <td width="50%" valign="top">
 
-### 🧪 [FRP Moisture Saturation Model](https://github.com/harshithab2/moisture-absorption-prediction.git)
+### [FRP Moisture Saturation Model](https://github.com/harshithab2/moisture-absorption-prediction.git)
 Physics-based exponential curve-fitting model for moisture absorption and saturation in FRP composites, packaged as a Gradio tool for laboratory use. Built during my CSIR-NAL internship.
 
 `Python` `SciPy` `Gradio` `Curve Fitting`
@@ -135,22 +135,48 @@ Physics-based exponential curve-fitting model for moisture absorption and satura
 
 ---
 
-## 🧭 How I Build
+## How I Build
+
 <div align="center">
 
-**Problem Definition** → **Data Collection** → **Preprocessing & Augmentation** → **Model Development** → **Evaluation & Explainability** → **Deployment**
+### ENGINEERING AN AI SOLUTION
 
 </div>
 
-<br>
+```mermaid
+flowchart TD
+    A(["01 · PROBLEM DEFINITION"]) --> B["02 · DATA COLLECTION"]
 
-| Solution path | Approach | Projects |
-|:--|:--|:--|
-| **Computer Vision** | CNNs, ViT, YOLO, transfer learning, Grad-CAM | Kisan-Mind, Vehicle Detection |
-| **RAG & LLM Agents** | Embeddings, FAISS, local LLMs, multi-agent workflows | EdgeLearn, Meeting Intelligence |
-| **Classical ML & Modeling** | Random Forest, curve fitting, cross-validation | ChainShield, FRP Moisture Model |
+    B --> C["03 · DATA PREPROCESSING<br/>Cleaning · Augmentation · OCR"]
 
-## 🛠️ Tech stack
+    C --> D{"04 · SELECT AI APPROACH"}
+
+    D --> E["Computer Vision<br/>CNN · ViT · YOLO"]
+    D --> F["Generative AI<br/>LLMs · RAG · Agents"]
+    D --> G["Classical ML<br/>RF · SVM · Curve Fitting"]
+
+    E --> H["05 · MODEL DEVELOPMENT"]
+    F --> H
+    G --> H
+
+    H --> I["06 · EVALUATION & EXPLAINABILITY<br/>Metrics · Cross-validation · Grad-CAM"]
+
+    I --> J{"Performance satisfactory?"}
+
+    J -->|No| H
+    J -->|Yes| K["07 · DEPLOYMENT<br/>FastAPI · Flask · Gradio · Streamlit"]
+
+    K --> L(["08 · USER-READY AI SOLUTION"])
+
+    style A fill:#172554,stroke:#38BDF8,color:#fff
+    style L fill:#064E3B,stroke:#22C55E,color:#fff
+    style D fill:#4C1D95,stroke:#A78BFA,color:#fff
+    style J fill:#713F12,stroke:#FACC15,color:#fff
+    style K fill:#881337,stroke:#FB7185,color:#fff
+```
+
+
+## Tech stack
 
 <div align="center">
 
@@ -191,7 +217,7 @@ Physics-based exponential curve-fitting model for moisture absorption and satura
 
 ---
 
-## 🧩 Capability Matrix
+## Capability Matrix
 
 <div align="center">
 
@@ -236,7 +262,7 @@ Voice & bilingual UIs
 
 ---
 
-## 💪 Strength Matrix
+## Strength Matrix
 
 <div align="center">
 
@@ -253,7 +279,7 @@ Voice & bilingual UIs
 
 ---
 
-## 📡 Opportunity Radar
+## Opportunity Radar
 
 <div align="center">
 
@@ -268,7 +294,7 @@ Voice & bilingual UIs
 
 ---
 
-## 🎓 Certifications & Hackathons
+## Certifications & Hackathons
 
 - **Distributed Systems** (Elite + Gold), NPTEL, IIT Kanpur
 - **Design & Implementation of Human-Computer Interfaces** (Elite + Silver), NPTEL, IIT Guwahati
